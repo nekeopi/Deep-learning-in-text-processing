@@ -1,0 +1,1 @@
+Here is the final project for the Deep Learning in Text Processing course. From what I remember, the task was to use several different language models, modify them (e.g., by adding a custom classification head), and perform tasks such as sentiment analysis.
